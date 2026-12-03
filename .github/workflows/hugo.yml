@@ -20,7 +20,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'  # 版本根据自己选择，latest是0.145.0
+          hugo-version: '0.145.0'
           extended: true  # 还是扩展版，功能更全面一些
 
       - name: Build
