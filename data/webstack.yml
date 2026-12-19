@@ -21,10 +21,10 @@
       logo: images/logos/racknerd.png
       url: https://my.racknerd.com/aff.php?aff=13491
       description: 一年仅10.99每月3T流量17G固态硬盘
-    - title: Switch eSIM卡
-      logo: images/logos/Switch.jpg
-      url: https://s.tb.cn/c.0wEMb6
-      description: 让国行手机也有eSIM功能
+    - title: IP纯净度检测
+      logo: images/logos/ipgo.svg
+      url: https://ip-go.com/
+      description: IP位置、纯净度、住宅/机房、黑名单一键检测
     - title: 环球巴士
       qrcode: 
       logo: images/logos/HQBS.png
