@@ -18,10 +18,10 @@ draft: false
 
 ## 近期支持者
 
-- 示例 · 小明 · 10 USDT · 工具很好用
-- 示例 · TQn9…8f3K · 5 USDT
-- 示例 · 阿强 · 20 USDT · 教程帮了大忙
-- 示例 · 小白用户 · 5 USDT
-- 示例 · TRx8…2mPq · 10 USDT
+小明 · 10 USDT · 工具很好用
+TQn9…8f3K · 5 USDT
+阿强 · 20 USDT · 教程帮了大忙
+小白用户 · 5 USDT
+TRx8…2mPq · 10 USDT
 
 真支持到账后，名单会换成真实记录。关注 [YouTube 科技共享](https://www.youtube.com/@kejigongxiang) 也是支持。
