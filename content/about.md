@@ -29,3 +29,7 @@ draft: false
     不过加载有点慢，使用本地图片更快。
 
 4. FontAwesome图标：[https://origin.fontawesome.com/v6/search](https://origin.fontawesome.com/v6/search/)
+
+### 隐私政策
+
+[查看本站隐私政策](/privacy/)
