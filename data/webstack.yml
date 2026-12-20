@@ -1067,37 +1067,28 @@
 - taxonomy: 友情链接
   icon: fa-link
   friend:
-    - title: 子页面一
-      url: sub1
-      description: 本站子页面1
-    - title: 子页面二
-      url: sub2
-      description: 本站子页面2
-    - title: webstack.cc
-      url: https://webstack.cc
-      description: webstack - 设计师网址导航
-    - title: 一为导航
-      url: https://nav.iowen.cn/
-      description: onenav主题演示站
-    - title: 趣导航
-      url: https://qssily.com/
-    - title: 404导航
-      url: https://www.404dh.icu/
-      description: 只导航优质资源
-    - title: OPENI
-      url: https://openi.cn/
-    - title: 飞猪ai导航
-      url: https://feizhuke.com/
-      description: AI工具集箱
-    - title: bioit导航
-      url: https://www.bioit.top/
-      description:
-    - title: 所长导航
-      url: https://liutongxu.github.io/
-      description:
-    - title: 一为webstack
-      url: https://webstack.iotheme.cn/
-    - title: iplaycode
-      url: https://iplaycode.github.io/nav/
-      description: iplaycode的demo导航网站
+    - title: IP纯净度检测
+      url: https://ip-go.com/
+      description: IP位置、纯净度、住宅机房一键检测
+    - title: IT工具
+      url: https://99688988.xyz/
+      description: 免费在线工具不用注册
+    - title: YouTube 科技共享
+      url: https://www.youtube.com/@kejigongxiang
+      description: 纯小白软件教程频道
+    - title: 科技共享博客
+      url: https://kjgx668.blogspot.com
+      description: 教程图文版
+    - title: GitHub
+      url: https://github.com/KJGX66F
+      description: 开源项目主页
+    - title: 纯小白入门指南
+      url: https://kjgx.168668520.xyz/beginner/
+      description: 手机电脑工具怎么选
+    - title: 住宅IP指南
+      url: https://kjgx.168668520.xyz/residential-ip/
+      description: 住宅与机房区别
+    - title: 赞助支持
+      url: https://99688988.xyz/sponsor/
+      description: 支持科技共享
 ---
