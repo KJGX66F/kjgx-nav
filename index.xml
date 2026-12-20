@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>科技共享导航</title><link>https://kjgx.168668520.xyz/</link><description>Recent content on 科技共享导航</description><generator>Hugo</generator><language>zh-CN</language><copyright>kjgx</copyright><lastBuildDate>Wed, 20 Dec 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://kjgx.168668520.xyz/index.xml" rel="self" type="application/rss+xml"/><item><title>关于网站</title><link>https://kjgx.168668520.xyz/about/</link><pubDate>Wed, 20 Dec 2023 00:00:00 +0000</pubDate><guid>https://kjgx.168668520.xyz/about/</guid><description>&lt;p>本网站由 &lt;a href="https://github.com/gohugoio/hugo">Hugo&lt;/a> 驱动，使用 &lt;a href="https://github.com/oulh/hugo-webstack">hugo-webstack&lt;/a> 主题，通过 Github &lt;a href="https://pages.github.com/">Pages&lt;/a> 构建。&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>科技共享导航</title><link>https://kjgx.168668520.xyz/</link><description>Recent content on 科技共享导航</description><generator>Hugo</generator><language>zh-CN</language><copyright>kjgx</copyright><lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://kjgx.168668520.xyz/index.xml" rel="self" type="application/rss+xml"/><item><title>IP 检测工具怎么用：纯净度、住宅机房、黑名单看什么</title><link>https://kjgx.168668520.xyz/ip-tools/</link><pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate><guid>https://kjgx.168668520.xyz/ip-tools/</guid><description>&lt;p>拿到一个 IP，先别急着用，测三样：纯净度、住宅还是机房、进没进黑名单。三样都过关，再谈速度。&lt;/p>
+&lt;h2 id="纯净度看什么">纯净度看什么&lt;/h2>
+&lt;p>纯净度就是这个 IP 被网站当正常用户还是可疑流量的程度。风险百分比越低越干净：0–10% 基本正常，30% 以上注册类操作容易被拦，60% 以上别拿来注册账号。&lt;/p>
+&lt;h2 id="住宅还是机房">住宅还是机房&lt;/h2>
+&lt;p>住宅 IP 来自家庭宽带，机房 IP 来自数据中心。注册账号住宅更稳，日常浏览机房也够用。判定看 ASN 归属和多家数据源标记，不是商家说了算。&lt;/p>
+&lt;h2 id="黑名单">黑名单&lt;/h2>
+&lt;p>进了公开黑名单，注册、发邮件、登录验证都会变严。进一两家影响有限，进五家以上这个 IP 基本废了，换一个比申诉划算。&lt;/p>
+&lt;h2 id="在哪测">在哪测&lt;/h2>
+&lt;p>打开 &lt;a href="https://ip-go.com/">ip-go.com&lt;/a> 自动测，位置、纯净度、住宅机房、黑名单一页看全，手机电脑都能用，不用装软件。&lt;/p></description></item><item><title>住宅 IP 是什么？和机房 IP 区别在哪</title><link>https://kjgx.168668520.xyz/residential-ip/</link><pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate><guid>https://kjgx.168668520.xyz/residential-ip/</guid><description>&lt;p>住宅 IP 是运营商分给家庭宽带的地址，背后是真人家庭网络；机房 IP 属于数据中心，背后是服务器。网站风控最爱查这一项。&lt;/p>
+&lt;h2 id="为什么注册账号住宅更稳">为什么注册账号住宅更稳&lt;/h2>
+&lt;p>机房 IP 段常被批量注册滥用，整段信誉差，新账号一出生就被打标记。住宅 IP 混在真实用户里，信誉正常，通过率明显高。对 IP 敏感的服务，住宅出口是基本盘。&lt;/p>
+&lt;h2 id="家宽不等于零风控">家宽不等于零风控&lt;/h2>
+&lt;p>这是最常见的误会。住宅 IP 被共享给很多人、被前任用户刷过、进了黑名单，风险照样高。看的是这个 IP 的实际信誉，不是它挂着住宅的名头。&lt;/p>
+&lt;h2 id="机房-ip-能用吗">机房 IP 能用吗&lt;/h2>
+&lt;p>看用途。看视频、查资料、日常浏览，机房速度快又稳定。只有注册账号、绑支付、过严格风控，才值得换住宅。&lt;/p>
+&lt;h2 id="怎么确认">怎么确认&lt;/h2>
+&lt;p>拿到 IP 先去 &lt;a href="https://ip-go.com/">ip-go.com&lt;/a> 测：住宅判定、纯净度、黑名单三样对齐了再用，商家宣传不算数。&lt;/p></description></item><item><title>免费工具怎么选才靠谱？本站收录标准</title><link>https://kjgx.168668520.xyz/free-tools/</link><pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate><guid>https://kjgx.168668520.xyz/free-tools/</guid><description>&lt;p>免费工具满天飞，靠谱的少。这页讲本站怎么挑工具，你自己判断时也能照这个标准。&lt;/p>
+&lt;h2 id="收录标准">收录标准&lt;/h2>
+&lt;ul>
+&lt;li>官方来源：链接指向官网或作者仓库，不收套壳下载站。&lt;/li>
+&lt;li>实测过：能打开、能用、核心功能不收费，才收录。&lt;/li>
+&lt;li>不绑卡：要先绑信用卡、先充值的免费工具，不收。&lt;/li>
+&lt;li>说人话：宣传口径夸张到离谱的，先打问号，实测打脸就下架。&lt;/li>
+&lt;/ul>
+&lt;h2 id="自己判断三步">自己判断三步&lt;/h2>
+&lt;p>第一看来源，是不是官方；第二看收费方式，免费到哪一步；第三看口碑，评论区和反馈区有没有大面积翻车。三步都过，再下载。&lt;/p>
+&lt;h2 id="避坑提醒">避坑提醒&lt;/h2>
+&lt;ul>
+&lt;li>「永久免费、零风控」是话术，不是承诺，工具随时可能停服。&lt;/li>
+&lt;li>免费平台改政策是常事，今天能用明天封，别把重要账号绑死在一个工具上。&lt;/li>
+&lt;li>重要账号固定用测过干净的出口，别频繁换 IP。&lt;/li>
+&lt;/ul>
+&lt;p>工具列表回&lt;a href="https://kjgx.168668520.xyz/">导航首页&lt;/a>，IP 先测 &lt;a href="https://ip-go.com/">ip-go.com&lt;/a>。&lt;/p></description></item><item><title>纯小白入门指南：手机电脑工具怎么选</title><link>https://kjgx.168668520.xyz/beginner/</link><pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate><guid>https://kjgx.168668520.xyz/beginner/</guid><description>&lt;p>第一次接触这类工具，最怕的不是不会用，是下错软件、进错网站、把账号搭进去。这页把顺序讲清，照着走就行。&lt;/p>
+&lt;h2 id="第一步先想清你要干什么">第一步：先想清你要干什么&lt;/h2>
+&lt;p>看视频、查资料、注册账号、日常浏览，需求不一样，工具也不一样。只浏览的选简单稳定的；要注册账号的，先看 IP 干不干净。需求没想清就乱装一堆，最后哪个都不好用。&lt;/p>
+&lt;h2 id="第二步只从官方和可信来源下载">第二步：只从官方和可信来源下载&lt;/h2>
+&lt;p>软件只去官网或作者的 GitHub 下载，导航站收录的链接都指向官方。搜索引擎里排前面的下载站很多是套壳带广告的，装完多一堆全家桶。下载完看一眼文件名和大小，对不上就删。&lt;/p>
+&lt;h2 id="第三步先测-ip再登录账号">第三步：先测 IP，再登录账号&lt;/h2>
+&lt;p>新工具连上后，先打开 &lt;a href="https://ip-go.com/">IP 纯净度检测&lt;/a> 看出口：位置对不对、住宅还是机房、风险高不高。确认干净了再登录重要账号，顺序反了，账号先被标记，换工具也救不回来。&lt;/p>
+&lt;h2 id="常见坑">常见坑&lt;/h2>
+&lt;ul>
+&lt;li>免费工具要你先充钱、先绑卡的，直接关掉。&lt;/li>
+&lt;li>宣传「永久、零风控、全平台」的，基本是话术，实测了才算。&lt;/li>
+&lt;li>同一个账号频繁换 IP、换国家登录，风控最爱盯这个。&lt;/li>
+&lt;/ul>
+&lt;p>更多工具回到&lt;a href="https://kjgx.168668520.xyz/">导航首页&lt;/a>挑，视频教程在 &lt;a href="https://www.youtube.com/@kejigongxiang">YouTube 科技共享&lt;/a>。&lt;/p></description></item><item><title>关于网站</title><link>https://kjgx.168668520.xyz/about/</link><pubDate>Wed, 20 Dec 2023 00:00:00 +0000</pubDate><guid>https://kjgx.168668520.xyz/about/</guid><description>&lt;p>本网站由 &lt;a href="https://github.com/gohugoio/hugo">Hugo&lt;/a> 驱动，使用 &lt;a href="https://github.com/oulh/hugo-webstack">hugo-webstack&lt;/a> 主题，通过 Github &lt;a href="https://pages.github.com/">Pages&lt;/a> 构建。&lt;/p>
 &lt;p>&lt;a href="https://github.com/oulh/hugo-webstack">hugo-webstack&lt;/a> 是基于&lt;strong>纯静态&lt;/strong>的网址导航网站&lt;a href="https://github.com/WebStackPage/WebStackPage.github.io">webstack.cc&lt;/a> 制作的&lt;a href="https://gohugo.io/">Hugo&lt;/a>主题。&lt;/p>
 &lt;h3 id="本站模板">本站模板&lt;/h3>
 &lt;p>&lt;a href="https://github.com/oulh/nav">https://github.com/oulh/nav&lt;/a>&lt;/p>
