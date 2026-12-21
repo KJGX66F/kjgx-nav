@@ -86,6 +86,44 @@
       description: 一线的APP推广项目分发和流量变现平台
 
 
+- taxonomy: 网络工具
+  icon: fa-solid fa-network-wired
+  links:
+    - title: IP纯净度检测
+      logo: images/logos/ipgo-icon-nav.svg
+      url: https://ip-go.com/
+      description: IP位置、纯净度、住宅机房、黑名单一键检测
+    - title: Websocket测试
+      url: https://tool.1ab.cn/websocket/
+      description: Websocket在线测试工具
+    - title: 各地电信DNS
+      url: https://tool.1ab.cn/dnsdx/
+      description: 电信免费DNS服务器大全
+    - title: IP地址归属地查询
+      url: https://tool.1ab.cn/ip/
+      description: IP地址查询工具
+    - title: 各地铁通DNS
+      url: https://tool.1ab.cn/dnstt/
+      description: 中国铁通公共DNS解析服务大全
+    - title: 各地联通DNS
+      url: https://tool.1ab.cn/dnslt/
+      description: 联通免费DNS服务器大全
+    - title: 各地区公共DNS
+      url: https://tool.1ab.cn/alldns/
+      description: 各地区DNS大全
+    - title: 获取浏览器信息
+      url: https://tool.1ab.cn/browserinfo/
+      description: 在线查看浏览器客户端系统信息
+    - title: 教育网DNS
+      url: https://tool.1ab.cn/dnsedu/
+      description: 中国教育网公共DNS解析服务大全
+    - title: 美国DNS
+      url: https://tool.1ab.cn/dnsusa/
+      description: 美国公共DNS解析服务大全
+    - title: 各地移动DNS
+      url: https://tool.1ab.cn/dnsyd/
+      description: 中国移动公共DNS解析服务大全
+
 - taxonomy: 社区咨询
   icon: fa-regular fa-newspaper
   links: 
