@@ -26,7 +26,7 @@
       url: https://ip-go.com/
       description: IP位置、纯净度、住宅/机房、黑名单一键检测
     - title: PDF工具
-      logo: https://www.google.com/s2/favicons?sz=64&domain=pdf.99688988.xyz
+      logo: images/logos/pdf-tools.svg
       url: https://pdf.99688988.xyz/zh/
       description: 合并、拆分、压缩、转换95+工具，文件不上传
     - title: 环球巴士
