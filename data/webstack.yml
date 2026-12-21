@@ -93,36 +93,45 @@
       logo: images/logos/ipgo-icon-nav.svg
       url: https://ip-go.com/
       description: IP位置、纯净度、住宅机房、黑名单一键检测
-    - title: Websocket测试
-      url: https://tool.1ab.cn/websocket/
-      description: Websocket在线测试工具
-    - title: 各地电信DNS
-      url: https://tool.1ab.cn/dnsdx/
-      description: 电信免费DNS服务器大全
-    - title: IP地址归属地查询
-      url: https://tool.1ab.cn/ip/
-      description: IP地址查询工具
-    - title: 各地铁通DNS
-      url: https://tool.1ab.cn/dnstt/
-      description: 中国铁通公共DNS解析服务大全
-    - title: 各地联通DNS
-      url: https://tool.1ab.cn/dnslt/
-      description: 联通免费DNS服务器大全
-    - title: 各地区公共DNS
-      url: https://tool.1ab.cn/alldns/
-      description: 各地区DNS大全
-    - title: 获取浏览器信息
-      url: https://tool.1ab.cn/browserinfo/
-      description: 在线查看浏览器客户端系统信息
-    - title: 教育网DNS
-      url: https://tool.1ab.cn/dnsedu/
-      description: 中国教育网公共DNS解析服务大全
-    - title: 美国DNS
-      url: https://tool.1ab.cn/dnsusa/
-      description: 美国公共DNS解析服务大全
-    - title: 各地移动DNS
-      url: https://tool.1ab.cn/dnsyd/
-      description: 中国移动公共DNS解析服务大全
+    - title: IP138
+      url: https://www.ip138.com/
+      description: IP地址归属地查询，老牌工具
+    - title: 阿里公共DNS
+      url: https://www.alidns.com/
+      description: 223.5.5.5 官方公共DNS
+    - title: 腾讯DNSPod
+      url: https://www.dnspod.cn/Products/Public.DNS
+      description: 119.29.29.29 官方公共DNS
+    - title: 114DNS
+      url: https://www.114dns.com/
+      description: 114.114.114.114 国内老牌公共DNS
+    - title: 站长工具
+      url: https://tool.chinaz.com/
+      description: Ping、域名、备案查询
+    - title: 测速网
+      url: https://www.speedtest.cn/
+      description: 宽带网速测试
+    - title: 草料二维码
+      url: https://cli.im/
+      description: 二维码生成器
+    - title: ProcessOn
+      url: https://www.processon.com/
+      description: 在线流程图思维导图
+    - title: 石墨文档
+      url: https://shimo.im/
+      description: 在线文档协作
+    - title: CF优选IP
+      url: https://cf.090227.xyz/
+      description: Cloudflare优选域名/IP列表
+    - title: BestCF
+      url: https://github.com/DustinWin/BestCF
+      description: CF优选IP订阅项目
+    - title: CloudflareSpeedTest
+      url: https://github.com/XIU2/CloudflareSpeedTest
+      description: 本地测CF优选IP速度，开源
+    - title: Cloudflare测速
+      url: https://speed.cloudflare.com/
+      description: Cloudflare官方测速
 
 - taxonomy: 社区咨询
   icon: fa-regular fa-newspaper
