@@ -25,6 +25,10 @@
       logo: images/logos/ipgo-icon-nav.svg
       url: https://ip-go.com/
       description: IP位置、纯净度、住宅/机房、黑名单一键检测
+    - title: PDF工具
+      logo: https://www.google.com/s2/favicons?sz=64&domain=pdf.99688988.xyz
+      url: https://pdf.99688988.xyz/zh/
+      description: 合并、拆分、压缩、转换95+工具，文件不上传
     - title: 环球巴士
       qrcode: 
       logo: images/logos/HQBS.png
@@ -59,10 +63,6 @@
       logo: https://www.google.com/s2/favicons?sz=64&domain=99688988.xyz
       url: https://99688988.xyz/base64-string-converter/
       description: 将utf-8能表示的所有字符进行Base64编码加密解密
-    - title: 文叔叔
-      logo: https://www.google.com/s2/favicons?sz=64&domain=wenshushu.cn
-      url: https://www.wenshushu.cn/
-      description: 传临时文件,大文件、永不限速
     - title: 网络剪贴板
       logo: images/logos/168668520.xyz.png
       url: https://clipboard.168668520.xyz/
@@ -859,6 +859,10 @@
           url: https://www.gaoding.com
           logo: images/logos/gaoding.png
           description: 免费在线抠图软件,图片快速换背景-抠白底图
+        - title: 文叔叔
+          url: https://www.wenshushu.cn/
+          logo: https://www.google.com/s2/favicons?sz=64&domain=wenshushu.cn
+          description: 传临时文件,大文件、永不限速
         
     - term: Chrome插件
       links:
@@ -1073,6 +1077,9 @@
     - title: IT工具
       url: https://99688988.xyz/
       description: 免费在线工具不用注册
+    - title: PDF工具
+      url: https://pdf.99688988.xyz/zh/
+      description: PDF合并拆分压缩转换，文件不上传
     - title: YouTube 科技共享
       url: https://www.youtube.com/@kejigongxiang
       description: 纯小白软件教程频道
