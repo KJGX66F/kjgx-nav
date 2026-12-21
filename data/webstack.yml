@@ -136,6 +136,46 @@
       url: https://speed.cloudflare.com/
       description: Cloudflare官方测速
 
+    - title: 微信文件传输助手
+      url: https://filehelper.weixin.qq.com/
+      description: 电脑手机互传文件
+    - title: 临时邮箱
+      url: https://temp-mail.org/zh/
+      description: 注册防骚扰，用完就扔
+    - title: 快递100
+      url: https://www.kuaidi100.com/
+      description: 快递查询
+    - title: 12306
+      url: https://www.12306.cn/
+      description: 火车票官方
+    - title: 手机归属地
+      url: https://www.ip138.com/shouji/
+      description: 手机号码归属地查询
+    - title: 汇率换算
+      url: https://www.xe.com/zh-CN/currencyconverter/
+      description: 实时汇率换算
+    - title: 腾讯翻译君
+      url: https://fanyi.qq.com/
+      description: 在线翻译，国内直连
+    - title: 在线OCR
+      url: https://ocr.wdku.net/
+      description: 图片转文字
+    - title: 短链接生成
+      url: https://sina.lt/
+      description: 长网址变短链接
+    - title: 密码生成器
+      url: https://99688988.xyz/token-generator
+      description: 随机强密码，咱们IT工具
+    - title: 天气网
+      url: https://www.weather.com.cn/
+      description: 天气预报
+    - title: 万年历
+      url: https://www.wannianli.com.cn/
+      description: 黄历节假日
+    - title: 在线PS
+      url: https://www.photopea.com/
+      description: 浏览器修图
+
 - taxonomy: 社区咨询
   icon: fa-regular fa-newspaper
   links: 
