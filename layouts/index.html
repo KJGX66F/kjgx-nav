@@ -124,7 +124,7 @@
                     <a href="{{ .url }}" target="_blank" class="xe-widget xe-conversations box2 label-info" data-toggle="tooltip" data-placement="bottom" data-html="true" title="<img src='{{ .qrcode }}' width='128'>">
                         <div class="xe-comment-entry">
                             <div class="xe-user-img">
-                                <img class="img-circle lazy" data-title="{{ .title }}" src="./images/favicon.png" data-src="{{ if .logo }}{{ .logo }}{{ else }}https://{{ (urls.Parse .url).Host }}/favicon.ico{{ end }}" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://api.iowen.cn/favicon/'+new URL(this.dataset.src).hostname+'.png'}else{letterAvatar(this)}" width="40">
+                                <img class="img-circle lazy" data-title="{{ .title }}" src="./images/favicon.png" data-src="{{ if .logo }}{{ .logo }}{{ else }}https://{{ (urls.Parse .url).Host }}/favicon.ico{{ end }}" onerror="iconRace(this)" width="40">
                             </div>
                             <div class="xe-comment">
                                 <div class="xe-user-name overflowClip_1">
@@ -141,7 +141,7 @@
                     title="{{ .description }} {{ .url }}">
                         <div class="xe-comment-entry">
                             <div class="xe-user-img">
-                                <img class="img-circle lazy" data-title="{{ .title }}" src="./images/favicon.png" data-src="{{ if .logo }}{{ .logo }}{{ else }}https://{{ (urls.Parse .url).Host }}/favicon.ico{{ end }}" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://api.iowen.cn/favicon/'+new URL(this.dataset.src).hostname+'.png'}else{letterAvatar(this)}" width="40">
+                                <img class="img-circle lazy" data-title="{{ .title }}" src="./images/favicon.png" data-src="{{ if .logo }}{{ .logo }}{{ else }}https://{{ (urls.Parse .url).Host }}/favicon.ico{{ end }}" onerror="iconRace(this)" width="40">
                             </div>
                             <div class="xe-comment">
                                 <div class="xe-user-name overflowClip_1">
@@ -168,7 +168,7 @@
                     <a href="{{ .url }}" target="_blank" class="xe-widget xe-conversations box2 label-info" data-toggle="tooltip" data-placement="bottom" data-html="true" title="<img src='{{ .qrcode }}' width='128'>">
                         <div class="xe-comment-entry">
                             <div class="xe-user-img">
-                                <img class="img-circle lazy" data-title="{{ .title }}" src="./images/favicon.png" data-src="{{ if .logo }}{{ .logo }}{{ else }}https://{{ (urls.Parse .url).Host }}/favicon.ico{{ end }}" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://api.iowen.cn/favicon/'+new URL(this.dataset.src).hostname+'.png'}else{letterAvatar(this)}" width="40">
+                                <img class="img-circle lazy" data-title="{{ .title }}" src="./images/favicon.png" data-src="{{ if .logo }}{{ .logo }}{{ else }}https://{{ (urls.Parse .url).Host }}/favicon.ico{{ end }}" onerror="iconRace(this)" width="40">
                             </div>
                             <div class="xe-comment">
                                 <div class="xe-user-name overflowClip_1">
@@ -185,7 +185,7 @@
                     title="{{ .description }} {{ .url }}">
                         <div class="xe-comment-entry">
                             <div class="xe-user-img">
-                                <img class="img-circle lazy" data-title="{{ .title }}" src="./images/favicon.png" data-src="{{ if .logo }}{{ .logo }}{{ else }}https://{{ (urls.Parse .url).Host }}/favicon.ico{{ end }}" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://api.iowen.cn/favicon/'+new URL(this.dataset.src).hostname+'.png'}else{letterAvatar(this)}" width="40">
+                                <img class="img-circle lazy" data-title="{{ .title }}" src="./images/favicon.png" data-src="{{ if .logo }}{{ .logo }}{{ else }}https://{{ (urls.Parse .url).Host }}/favicon.ico{{ end }}" onerror="iconRace(this)" width="40">
                             </div>
                             <div class="xe-comment">
                                 <div class="xe-user-name overflowClip_1">
@@ -398,6 +398,19 @@ function letterAvatar(img){
   x.beginPath(); x.arc(64,64,62,0,7); x.fill();
   x.fillStyle='#fff'; x.font='bold 64px sans-serif'; x.textAlign='center'; x.textBaseline='middle';
   x.fillText(ch,64,68); img.src=c.toDataURL();
+}
+
+function iconRace(img){
+  if(img.dataset.racing) return; img.dataset.racing=1;
+  var host; try{host=new URL(img.dataset.src).hostname}catch(e){letterAvatar(img);return}
+  var urls=['https://api.iowen.cn/favicon/'+host+'.png',
+            'https://icons.duckduckgo.com/ip3/'+host+'.ico',
+            'https://www.google.com/s2/favicons?sz=64&domain='+host];
+  var left=urls.length, done=false;
+  urls.forEach(function(u){ var i=new Image();
+    i.onload=function(){ if(!done && i.naturalWidth>1){done=true; img.src=u;} else if(--left===0 && !done) letterAvatar(img); };
+    i.onerror=function(){ if(--left===0 && !done) letterAvatar(img); };
+    i.src=u; });
 }
 </script>
 </body>
