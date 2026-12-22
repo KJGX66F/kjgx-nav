@@ -170,13 +170,16 @@
       url: https://www.weather.com.cn/
       description: 天气预报
     - title: 万年历
+      logo: https://icons.duckduckgo.com/ip3/www.wannianli.com.cn.ico
       url: https://www.wannianli.com.cn/
       description: 黄历节假日
     - title: 在线PS
+      logo: https://www.photopea.com/promo/icon512.png
       url: https://www.photopea.com/
       description: 浏览器修图
 
     - title: Google站长工具
+      logo: https://www.google.com/favicon.ico
       url: https://search.google.com/search-console
       description: 谷歌收录查询，提交sitemap请求索引
     - title: Bing站长工具
