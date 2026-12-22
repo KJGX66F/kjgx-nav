@@ -124,7 +124,7 @@
                     <a href="{{ .url }}" target="_blank" class="xe-widget xe-conversations box2 label-info" data-toggle="tooltip" data-placement="bottom" data-html="true" title="<img src='{{ .qrcode }}' width='128'>">
                         <div class="xe-comment-entry">
                             <div class="xe-user-img">
-                                <img class="img-circle lazy" src="./images/favicon.png" data-src="{{ if .logo }}{{ .logo }}{{ else }}https://{{ (urls.Parse .url).Host }}/favicon.ico{{ end }}" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://icons.duckduckgo.com/ip3/'+new URL(this.dataset.src).hostname+'.ico'}else{this.src='./images/favicon.png'}" width="40">
+                                <img class="img-circle lazy" data-title="{{ .title }}" src="./images/favicon.png" data-src="{{ if .logo }}{{ .logo }}{{ else }}https://{{ (urls.Parse .url).Host }}/favicon.ico{{ end }}" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://icons.duckduckgo.com/ip3/'+new URL(this.dataset.src).hostname+'.ico'}else{letterAvatar(this)}" width="40">
                             </div>
                             <div class="xe-comment">
                                 <div class="xe-user-name overflowClip_1">
@@ -141,7 +141,7 @@
                     title="{{ .description }} {{ .url }}">
                         <div class="xe-comment-entry">
                             <div class="xe-user-img">
-                                <img class="img-circle lazy" src="./images/favicon.png" data-src="{{ if .logo }}{{ .logo }}{{ else }}https://{{ (urls.Parse .url).Host }}/favicon.ico{{ end }}" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://icons.duckduckgo.com/ip3/'+new URL(this.dataset.src).hostname+'.ico'}else{this.src='./images/favicon.png'}" width="40">
+                                <img class="img-circle lazy" data-title="{{ .title }}" src="./images/favicon.png" data-src="{{ if .logo }}{{ .logo }}{{ else }}https://{{ (urls.Parse .url).Host }}/favicon.ico{{ end }}" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://icons.duckduckgo.com/ip3/'+new URL(this.dataset.src).hostname+'.ico'}else{letterAvatar(this)}" width="40">
                             </div>
                             <div class="xe-comment">
                                 <div class="xe-user-name overflowClip_1">
@@ -168,7 +168,7 @@
                     <a href="{{ .url }}" target="_blank" class="xe-widget xe-conversations box2 label-info" data-toggle="tooltip" data-placement="bottom" data-html="true" title="<img src='{{ .qrcode }}' width='128'>">
                         <div class="xe-comment-entry">
                             <div class="xe-user-img">
-                                <img class="img-circle lazy" src="./images/favicon.png" data-src="{{ if .logo }}{{ .logo }}{{ else }}https://{{ (urls.Parse .url).Host }}/favicon.ico{{ end }}" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://icons.duckduckgo.com/ip3/'+new URL(this.dataset.src).hostname+'.ico'}else{this.src='./images/favicon.png'}" width="40">
+                                <img class="img-circle lazy" data-title="{{ .title }}" src="./images/favicon.png" data-src="{{ if .logo }}{{ .logo }}{{ else }}https://{{ (urls.Parse .url).Host }}/favicon.ico{{ end }}" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://icons.duckduckgo.com/ip3/'+new URL(this.dataset.src).hostname+'.ico'}else{letterAvatar(this)}" width="40">
                             </div>
                             <div class="xe-comment">
                                 <div class="xe-user-name overflowClip_1">
@@ -185,7 +185,7 @@
                     title="{{ .description }} {{ .url }}">
                         <div class="xe-comment-entry">
                             <div class="xe-user-img">
-                                <img class="img-circle lazy" src="./images/favicon.png" data-src="{{ if .logo }}{{ .logo }}{{ else }}https://{{ (urls.Parse .url).Host }}/favicon.ico{{ end }}" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://icons.duckduckgo.com/ip3/'+new URL(this.dataset.src).hostname+'.ico'}else{this.src='./images/favicon.png'}" width="40">
+                                <img class="img-circle lazy" data-title="{{ .title }}" src="./images/favicon.png" data-src="{{ if .logo }}{{ .logo }}{{ else }}https://{{ (urls.Parse .url).Host }}/favicon.ico{{ end }}" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://icons.duckduckgo.com/ip3/'+new URL(this.dataset.src).hostname+'.ico'}else{letterAvatar(this)}" width="40">
                             </div>
                             <div class="xe-comment">
                                 <div class="xe-user-name overflowClip_1">
@@ -386,5 +386,19 @@
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 {{ if .Site.Params.pinyin.enable }}<script src="https://cdn.jsdelivr.net/npm/pinyin-pro@3.19.0/dist/index.js"></script>{{ end }}
 <script type='text/javascript' src='./js/local-search.js'></script>
+
+<script>
+function letterAvatar(img){
+  if(img.dataset.done) return; img.dataset.done=1;
+  var t=(img.dataset.title||'?').trim(); var ch=t.charAt(0).toUpperCase();
+  var colors=['#007aff','#ff9500','#34c759','#ff3b30','#af52de','#00a8cc','#ff6482','#5e5ce6'];
+  var h=0; for(var i=0;i<t.length;i++) h=(h*31+t.charCodeAt(i))>>>0;
+  var c=document.createElement('canvas'); c.width=c.height=128;
+  var x=c.getContext('2d'); x.fillStyle=colors[h%colors.length];
+  x.beginPath(); x.arc(64,64,62,0,7); x.fill();
+  x.fillStyle='#fff'; x.font='bold 64px sans-serif'; x.textAlign='center'; x.textBaseline='middle';
+  x.fillText(ch,64,68); img.src=c.toDataURL();
+}
+</script>
 </body>
 </html>
