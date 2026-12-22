@@ -135,9 +135,9 @@
     - title: CloudflareSpeedTest
       url: https://github.com/XIU2/CloudflareSpeedTest
       description: 本地测CF优选IP速度，开源
-    - title: BestCF优选汇总
-      url: https://github.com/free-nodes/bestcf
-      description: CF优选域名/IP汇总，每半小时更新
+    - title: CF优选汇总
+      url: https://clash.99688988.xyz/tools/cf-preferred/
+      description: 配置小助手：优选域名/IP/ProxyIP一键复制
     - title: Cloudflare测速
       url: https://speed.cloudflare.com/
       description: Cloudflare官方测速
