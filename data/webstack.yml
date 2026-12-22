@@ -40,7 +40,7 @@
       description: "国内usdt消费,支付宝、微信充值，海外消费。"
     - title: visa虚拟卡
       qrcode: images/qrcodes/usdt.png
-      logo:
+      logo: images/logos/nav-visa.png
       url: https://app.pokepay.cc/pages/passport/invitation?r=145892
       description: usdt套现，国内拼多多消费，支付宝消费
     - title: IOS (苹果) ID 礼品卡/兑换码
@@ -812,7 +812,7 @@
           description: 矢量图形和插图。
         - title: indesign
           url: http://www.adobe.com/cn/products/indesign.html
-          logo: images/logos/INDESIGN .png
+          logo: images/logos/INDESIGN .png .png
           description: 页面设计、布局和出版。
         - title: cinema-4d
           url: https://www.maxon.net/en/products/cinema-4d/overview/
@@ -951,7 +951,7 @@
           description: create QR codes for free (Logo, T-Shirt, vCard, EPS)
         - title: ezgif
           url: https://ezgif.com
-          logo: images/logos/ezgif.png
+          logo: images/logos/Ezgif.png
           description: simple online GIF maker and toolset for basic animated GIF editing.
         - title: Android 9 patch
           url: http://inloop.github.io/shadow4android/
