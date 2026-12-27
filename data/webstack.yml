@@ -232,8 +232,8 @@
       url: https://gemini.google.com/
       description: 谷歌的AI助手，查资料做总结
     - title: Muse
-      url: https://claude.ai/
-      description: Anthropic的AI助手，长文写作强
+      url: https://muse.ai/
+      description: Meta的AI助手，能聊天能干活
 
 - taxonomy: 科技资讯
   icon: fa-regular fa-newspaper
