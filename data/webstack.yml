@@ -192,86 +192,85 @@
       url: https://www.bing.com/webmasters
       description: Bing收录查询，提交sitemap和URL
 
-- taxonomy: 社区咨询
-  icon: fa-regular fa-newspaper
-  links: 
-    - title: 雷锋网
-      logo: images/logos/leiphone.png
-      url: https://www.leiphone.com/
-      description: 人工智能和智能硬件领域的互联网科技媒体
-    - title: 36kr
-      logo: images/logos/36kr.png
-      url: https://36kr.com/
-      description: 创业资讯、科技新闻
-    - title: 数英网
-      logo: images/logos/digitaling.png
-      url: https://www.digitaling.com/
-      description: 数字媒体及职业招聘网站
-    - title: 猎云网
-      logo: images/logos/lieyunwang.png
-      url: https://www.lieyunwang.com/
-      description: 互联网创业项目推荐和创业创新资讯
-    - title: 人人都是产品经理
-      logo: images/logos/woshipm.png
-      url: http://www.woshipm.com/
-      description: 产品经理、产品爱好者学习交流平台
-    - title: 互联网早读课
-      logo: images/logos/zaodula.png
-      url: https://www.zaodula.com/
-      description: 互联网行业深度阅读与学习平台
-    - title: 产品壹佰 
-      logo: images/logos/chanpin100.png
-      url: http://www.chanpin100.com/
-      description: 为产品经理爱好者提供最优质的产品资讯、原创内容和相关视频课程
-    - title: PMCAFF
-      logo: images/logos/pmcaff.png
-      url: http://www.pmcaff.com/
-      description: 中国第一产品经理人气组织，专注于研究互联网产品
-    - title: 爱运营
-      logo: images/logos/iyunying.png
-      url: http://www.iyunying.org/
-      description: 网站运营人员学习交流，专注于网站产品运营管理、淘宝运营。
-    - title: 鸟哥笔记
-      logo: images/logos/niaogebiji.png
-      url: http://www.niaogebiji.com/
-      description: 移动互联网第一干货平台
-    - title: 古田路9号
-      logo: images/logos/gtn9.png
-      url: http://www.gtn9.com/
-      description: 国内专业品牌创意平台
-    - title: 优阁网
-      logo: images/logos/uigreat.png
-      url: http://www.uigreat.com/
-      description: UI设计师学习交流社区
-    
-
 - taxonomy: AI工具
   icon: fa-solid fa-robot
   links:
     - title: 豆包
       url: https://www.doubao.com/
       description: 字节AI助手，国内直接打开
-    - title: 通义千问
-      url: https://tongyi.aliyun.com/
-      description: 阿里大模型，国内直接打开
     - title: DeepSeek
       url: https://chat.deepseek.com/
       description: 国产大模型，国内直接打开
+    - title: 通义千问
+      url: https://tongyi.aliyun.com/
+      description: 阿里大模型，国内直接打开
     - title: 腾讯元宝
       url: https://yuanbao.tencent.com/
       description: 腾讯AI助手，国内直接打开
-    - title: 文心一言
-      url: https://yiyan.baidu.com/
-      description: 百度大模型，国内直接打开
-    - title: 智谱清言
-      url: https://chatglm.cn/
-      description: GLM大模型，国内直接打开
-    - title: 秘塔AI搜索
-      url: https://metaso.cn/
-      description: AI搜索无广告，国内直接打开
     - title: Kimi
       url: https://kimi.moonshot.cn/
       description: 长文本处理，国内直接打开
+    - title: 智谱清言
+      url: https://chatglm.cn/
+      description: GLM大模型，国内直接打开
+    - title: 文心一言
+      url: https://yiyan.baidu.com/
+      description: 百度大模型，国内直接打开
+    - title: 秘塔AI搜索
+      url: https://metaso.cn/
+      description: AI搜索无广告，国内直接打开
+    - title: 纳米AI搜索
+      url: https://www.n.cn/
+      description: 360旗下AI搜索，国内直接打开
+    - title: 讯飞星火
+      url: https://xinghuo.xfyun.cn/
+      description: 科大讯飞大模型，国内直接打开
+    - title: ChatGPT
+      url: https://chatgpt.com/
+      description: OpenAI的AI助手，写文案答问题
+    - title: Gemini
+      url: https://gemini.google.com/
+      description: 谷歌的AI助手，查资料做总结
+    - title: Muse
+      url: https://claude.ai/
+      description: Anthropic的AI助手，长文写作强
+
+- taxonomy: 科技资讯
+  icon: fa-regular fa-newspaper
+  links:
+    - title: IT之家
+      url: https://www.ithome.com/
+      description: 科技新闻与数码资讯，国内直接打开
+    - title: 快科技
+      url: https://www.mydrivers.com/
+      description: 硬件数码资讯与驱动下载
+    - title: 少数派
+      url: https://sspai.com/
+      description: 效率工具与数码生活指南
+    - title: 爱范儿
+      url: https://www.ifanr.com/
+      description: 科技生活与智能硬件资讯
+    - title: 机器之心
+      url: https://www.jiqizhixin.com/
+      description: 人工智能行业资讯与研究
+    - title: 量子位
+      url: https://www.qbitai.com/
+      description: AI科技资讯，追踪前沿动态
+    - title: 虎嗅
+      url: https://www.huxiu.com/
+      description: 商业科技资讯与深度观察
+    - title: 36氪
+      logo: images/logos/36kr.png
+      url: https://36kr.com/
+      description: 创业资讯、科技新闻
+    - title: 雷锋网
+      logo: images/logos/leiphone.png
+      url: https://www.leiphone.com/
+      description: 人工智能和智能硬件领域的互联网科技媒体
+    - title: B站科技区
+      url: https://www.bilibili.com/v/tech/
+      description: B站科技视频，教程测评都有
+
 - taxonomy: 免费资源
   icon: fa-solid fa-gift
   links:
