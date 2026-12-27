@@ -110,6 +110,30 @@
     </div>
 </nav>
 {{ template "search.html" . }}
+<style>
+.guide-sec{margin:18px 15px 6px}
+.guide-sec h4{margin:0 0 4px}
+.guide-sec p.intro{opacity:.75;margin:0 0 12px;font-size:13px;line-height:1.6}
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.guide-card{display:block;padding:14px 16px;border-radius:8px;background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.18);text-decoration:none!important}
+.guide-card strong{display:block;font-size:15px;margin-bottom:6px;color:inherit}
+.guide-card span{font-size:12.5px;line-height:1.55;opacity:.75;color:inherit}
+.guide-card:hover{border-color:#0d6dfc}
+@media(max-width:640px){.guide-grid{grid-template-columns:1fr 1fr}.guide-card{padding:11px 12px}.guide-card strong{font-size:13.5px}}
+</style>
+<section class="guide-sec">
+<h4 class="text-gray"><i class="fa fa-solid fa-book-open" style="margin-right:12px;"></i>原创指南</h4>
+<p class="intro">科技共享原创教程：工具怎么选、IP 怎么看、DNS 怎么换，纯小白照着走就行。</p>
+<div class="guide-grid">
+<a class="guide-card" href="./beginner/"><strong>纯小白入门指南</strong><span>手机电脑工具怎么选，先测 IP 再登录账号</span></a>
+<a class="guide-card" href="./ip-tools/"><strong>IP 检测工具怎么用</strong><span>纯净度、住宅机房、黑名单分别看什么</span></a>
+<a class="guide-card" href="./residential-ip/"><strong>住宅 IP 指南</strong><span>住宅与机房区别，为什么家宽不等于零风控</span></a>
+<a class="guide-card" href="./free-tools/"><strong>免费工具怎么选</strong><span>本站收录标准与自己判断三步</span></a>
+<a class="guide-card" href="./speed-troubleshooting/"><strong>网速慢怎么排查</strong><span>测速、延迟、丢包一步步看</span></a>
+<a class="guide-card" href="./qr-code-safety/"><strong>二维码安全防钓鱼</strong><span>扫码前看域名，生成要注意什么</span></a>
+<a class="guide-card" href="./dns-guide/"><strong>DNS 基础与公共 DNS</strong><span>阿里、腾讯、114 对比，换 DNS 有什么用</span></a>
+</div>
+</section>
 <div class="sites-list" style="margin-bottom: 8.5rem;">
 {{ range .Site.Data.webstack }}
     {{ if .list }}
@@ -232,6 +256,9 @@
                 <div class="footer-inner">
                     <div class="footer-text">
                         Copyright © {{ now.Format "2006"}} <a href=""><strong>{{ if .Site.Copyright }}{{ .Site.Copyright | safeHTML }}{{ else }}author{{ end }}</strong>&nbsp;&nbsp;</a>              
+                    </div>
+                    <div class="footer-text">
+                        <a href="./about/">关于本站</a>&nbsp;&middot;&nbsp;<a href="./privacy/">隐私政策</a>&nbsp;&middot;&nbsp;<a href="./sponsor/">赞助支持</a>
                     </div>
                     <div class="footer-text">                       
                         Design by <a href="https://github.com/WebStackPage/WebStackPage.github.io" target="_blank" style="color: rgb(13, 109, 252); font-weight: bold;">Webstack</a>&nbsp;&middot;&nbsp;Themes by <a href="https://github.com/oulh/hugo-webstack" target="_blank" style="color: rgb(13, 109, 252); font-weight: bold;">hugo-webstack</a>
