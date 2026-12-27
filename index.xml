@@ -1,4 +1,105 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>科技共享导航</title><link>https://kjgx.168668520.xyz/</link><description>Recent content on 科技共享导航</description><generator>Hugo</generator><language>zh-CN</language><copyright>kjgx</copyright><lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://kjgx.168668520.xyz/index.xml" rel="self" type="application/rss+xml"/><item><title>IP 检测工具怎么用：纯净度、住宅机房、黑名单看什么</title><link>https://kjgx.168668520.xyz/ip-tools/</link><pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate><guid>https://kjgx.168668520.xyz/ip-tools/</guid><description>&lt;p>拿到一个 IP，先别急着用，测三样：纯净度、住宅还是机房、进没进黑名单。三样都过关，再谈速度。&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>科技共享导航</title><link>https://kjgx.168668520.xyz/</link><description>Recent content on 科技共享导航</description><generator>Hugo</generator><language>zh-CN</language><copyright>kjgx</copyright><lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://kjgx.168668520.xyz/index.xml" rel="self" type="application/rss+xml"/><item><title>DNS基础：公共DNS怎么选，换DNS有什么用</title><link>https://kjgx.168668520.xyz/dns-guide/</link><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate><guid>https://kjgx.168668520.xyz/dns-guide/</guid><description>&lt;p>打开网页时，你输入的是域名，比如 &lt;code>example.com&lt;/code>，但电脑真正连接的是 IP 地址。把域名翻译成 IP 地址的服务就叫 DNS，相当于互联网的电话簿。DNS 慢或者出问题，表现就是网页迟迟打不开、图片加载不出来，但聊天软件却正常——因为聊天软件往往直连 IP，不走这一步翻译。&lt;/p>
+&lt;h2 id="默认-dns-和公共-dns-的区别">默认 DNS 和公共 DNS 的区别&lt;/h2>
+&lt;p>宽带装好时，路由器会自动使用运营商提供的 DNS，绝大多数情况下够用。公共 DNS 是第三方机构免费提供的解析服务，国内常用的有阿里公共 DNS（223.5.5.5）、腾讯 DNSPod（119.29.29.29）、114DNS（114.114.114.114），本站&lt;a href="https://kjgx.168668520.xyz/#">网络工具&lt;/a>分类里都收录了官方页面。&lt;/p>
+&lt;p>换公共 DNS 主要解决三类问题：&lt;/p>
+&lt;ul>
+&lt;li>运营商 DNS 偶尔抽风，某些网站解析失败或特别慢。&lt;/li>
+&lt;li>运营商 DNS 返回的地址不准确，把你导到很远的服务器节点，打开慢。&lt;/li>
+&lt;li>想让解析结果更干净，不被运营商插入广告或劫持到推广页。&lt;/li>
+&lt;/ul>
+&lt;p>但也要说清：换 DNS 不能让网速翻倍，它只影响「查电话簿」这一步，查完之后下载快慢取决于宽带和服务器本身。宣传换 DNS 就能大幅提速的，基本是夸大。&lt;/p>
+&lt;h2 id="怎么选公共-dns">怎么选公共 DNS&lt;/h2>
+&lt;p>选的时候看三点：离你近、稳定、运营方靠谱。国内用户优先选国内的公共 DNS，延迟低、解析国内网站准确；国外的公共 DNS 解析国内站点时可能返回海外节点，反而更慢。&lt;/p>
+&lt;p>具体建议很简单：先试阿里 223.5.5.5 和腾讯 119.29.29.29，二选一做主 DNS，另一个做备用。两个都由大厂维护，长期稳定。114DNS 也可以作为备选。不要用网上来历不明的 DNS 地址——DNS 是流量入口，恶意 DNS 可以把你访问的银行、邮箱域名导向假网站，这是真实存在的攻击方式，只填官方公布的地址。&lt;/p>
+&lt;h2 id="阿里腾讯114-三家对比">阿里、腾讯、114 三家对比&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>服务&lt;/th>
+ &lt;th>主 DNS&lt;/th>
+ &lt;th>备用 DNS&lt;/th>
+ &lt;th>特点&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>阿里公共 DNS&lt;/td>
+ &lt;td>223.5.5.5&lt;/td>
+ &lt;td>223.6.6.6&lt;/td>
+ &lt;td>节点多、解析快，国内站点准确，官方页在本站&lt;a href="https://kjgx.168668520.xyz/#">网络工具&lt;/a>分类&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>腾讯 DNSPod&lt;/td>
+ &lt;td>119.29.29.29&lt;/td>
+ &lt;td>119.28.28.28&lt;/td>
+ &lt;td>腾讯云维护，稳定性好，对腾讯系服务解析友好&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>114DNS&lt;/td>
+ &lt;td>114.114.114.114&lt;/td>
+ &lt;td>114.114.115.115&lt;/td>
+ &lt;td>老牌公共 DNS，覆盖广，适合做备用&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;p>三家都是免费、长期运营的正规服务，普通用户用哪家差别不大。选法很简单：主 DNS 填阿里或腾讯，备用填另一家或 114，这样一家出问题时自动切换。填完后用本站&lt;a href="https://kjgx.168668520.xyz/#">网络工具&lt;/a>里的测速工具对比一下打开速度，选体感更快的留下来，不要频繁更换。&lt;/p></description></item><item><title>二维码安全：扫码前怎么防钓鱼，生成二维码要注意什么</title><link>https://kjgx.168668520.xyz/qr-code-safety/</link><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate><guid>https://kjgx.168668520.xyz/qr-code-safety/</guid><description>&lt;p>二维码本质上只是一串文字的图形化，最常见的内容是网址。方便之处在于不用手输，风险也在这里：扫之前你看不到它到底指向哪里。钓鱼团伙正是利用这一点，把假冒银行、假冒快递、假冒客服的链接藏进二维码里。这篇讲扫码前怎么判断、自己生成二维码时要注意什么。&lt;/p>
+&lt;h2 id="扫码前先看域名这是最重要的一步">扫码前先看域名，这是最重要的一步&lt;/h2>
+&lt;p>正规扫码软件在打开链接前会显示完整网址，先别急着点，核对域名部分：&lt;/p>
+&lt;ul>
+&lt;li>官方域名是固定的。银行、支付、快递的官方域名拼写不会变，钓鱼域名常用形近字、多加后缀、把官方名字嵌在子域名里冒充，比如把真域名放在前面、后面跟一个陌生主域名。判断时看最后一个点之前的部分，那才是真正的主域名。&lt;/li>
+&lt;li>短链接域名要格外小心。二维码里如果是短链接，你完全看不到最终去向，陌生人发的短链接二维码不要扫。&lt;/li>
+&lt;li>扫码后如果页面要求输入银行卡号、支付密码、短信验证码，立刻关掉。正规机构不会通过扫码页面索要这些，验证码更不会让任何人代填。&lt;/li>
+&lt;/ul>
+&lt;h2 id="哪些场景的二维码最危险">哪些场景的二维码最危险&lt;/h2>
+&lt;ul>
+&lt;li>街边、停车场、共享设备上贴的二维码：可能被覆盖成收款到个人账户或钓鱼链接。付款前确认收款方名称是商家而不是个人。&lt;/li>
+&lt;li>短信、邮件里「包裹异常」「账户冻结」附带的二维码：快递和银行不会用这种方式让你处理问题，去官方 App 里查。&lt;/li>
+&lt;li>群里陌生人发的「红包」「优惠」二维码：多半是引流或钓鱼，扫完还要转发、填手机号的直接放弃。&lt;/li>
+&lt;li>要求下载 App 的二维码：只去官方应用商店下载，扫码装的安装包绕过了商店审核，是木马常见入口。&lt;/li>
+&lt;/ul>
+&lt;h2 id="自己生成二维码要注意什么">自己生成二维码要注意什么&lt;/h2>
+&lt;p>生成二维码用本站&lt;a href="https://kjgx.168668520.xyz/#">网络工具&lt;/a>收录的&lt;a href="https://cli.im/">草料二维码&lt;/a>这类正规工具。生成时有几个细节：&lt;/p>
+&lt;ul>
+&lt;li>链接先自己打开确认无误再生成，发出去之前用另一台手机扫一遍，确认跳转正确、页面正常。&lt;/li>
+&lt;li>静态二维码生成后内容不可改，网址一旦变更只能重新生成；需要经常改内容的场景用活码，但活码依赖服务商持续运营，重要用途优先静态码加自己域名的短链接，控制权在自己手里。&lt;/li>
+&lt;li>不要把带敏感参数的链接做成二维码到处贴，比如带登录令牌、管理后台地址的链接，扫到的人等于拿到了钥匙。&lt;/li>
+&lt;li>打印张贴的二维码定期检查有没有被人覆盖替换，商家收款码尤其要每天核对收款方。&lt;/li>
+&lt;/ul>
+&lt;h2 id="扫错了怎么办">扫错了怎么办&lt;/h2>
+&lt;p>如果已经扫了可疑二维码并且填了信息，按顺序处理：先改相关账号密码，在官方 App 里退出其他登录设备；绑了银行卡的联系银行冻结或限额；填了验证码的按已被盗刷风险处理，第一时间联系银行。只扫开页面没填任何东西的，关掉页面即可，一般不会有事。&lt;/p>
+&lt;p>养成习惯：扫码先看域名，付款先看收款方，要验证码的一律关掉。做到这三点，二维码钓鱼基本伤不到你。更多工具安全常识看&lt;a href="https://kjgx.168668520.xyz/free-tools/">免费工具怎么选&lt;/a>，常用工具在本站&lt;a href="https://kjgx.168668520.xyz/#">网络工具&lt;/a>分类里。&lt;/p>
+&lt;p>家里老人是二维码钓鱼的高发人群，建议帮他们把常用 App 的官方入口放在手机桌面，并约好一条规矩：凡是扫码后要输密码、验证码、银行卡号的，先打电话问子女再操作。这一条规矩比任何安全软件都管用。&lt;/p></description></item><item><title>网速慢怎么排查：测速、延迟、丢包一步步看</title><link>https://kjgx.168668520.xyz/speed-troubleshooting/</link><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate><guid>https://kjgx.168668520.xyz/speed-troubleshooting/</guid><description>&lt;p>网速慢是最常见的抱怨，但「慢」分很多种：下载慢、打开网页慢、游戏卡、视频缓冲，原因完全不同。乱换工具、乱改设置往往越弄越糟。这篇按顺序排查，先测清楚是哪一种慢，再对症处理，全程只用本站收录的免费工具。&lt;/p>
+&lt;h2 id="第一步先测速拿到三个数字">第一步：先测速，拿到三个数字&lt;/h2>
+&lt;p>打开本站&lt;a href="https://kjgx.168668520.xyz/#">网络工具&lt;/a>里的&lt;a href="https://www.speedtest.cn/">测速网&lt;/a>，测一次，记下三个数字：下载速度、上传速度、延迟（ping 值，单位毫秒 ms）。&lt;/p>
+&lt;ul>
+&lt;li>下载速度决定看视频、下文件的快慢。4K 视频大约需要 25Mbps 以上，日常浏览 10Mbps 就够。&lt;/li>
+&lt;li>上传速度决定发文件、开直播、视频通话的流畅度，家庭宽带上传通常比下载低很多，这是正常现象。&lt;/li>
+&lt;li>延迟决定反应快慢。打开网页、玩游戏卡不卡，主要看它。国内网站延迟 10–50ms 算正常，超过 100ms 就会明显感觉迟钝。&lt;/li>
+&lt;/ul>
+&lt;p>测速时注意：尽量用网线直连电脑测，Wi-Fi 测出来的是无线信号质量，不完全是宽带本身的速度。测的时候暂停下载、关掉占网速的软件，不然数字不准。&lt;/p>
+&lt;h2 id="第二步分清是宽带慢还是-wi-fi-慢">第二步：分清是宽带慢还是 Wi-Fi 慢&lt;/h2>
+&lt;p>测速结果远低于宽带套餐标称值，先别急着投诉。把电脑用网线直接插路由器再测一次：&lt;/p>
+&lt;ul>
+&lt;li>有线测速正常、无线慢，问题在 Wi-Fi：路由器位置太偏、隔墙太多、2.4GHz 频段被邻居干扰。优先连 5GHz 频段，路由器放客厅中央高处，离微波炉、蓝牙设备远一点。&lt;/li>
+&lt;li>有线也慢，重启光猫和路由器，等五分钟再测。还慢就记录测速截图，联系运营商报修，这是他们的责任范围。&lt;/li>
+&lt;/ul>
+&lt;p>手机用户同理：站在路由器旁边测和在卧室测，差距大就是信号覆盖问题，不是宽带问题。&lt;/p>
+&lt;h2 id="第三步延迟高丢包先看出口">第三步：延迟高、丢包，先看出口&lt;/h2>
+&lt;p>下载速度正常但打开网页慢、游戏跳 ping，多半是延迟或丢包问题。丢包指数据在传输途中丢失，需要重发，表现就是卡顿、转圈、语音断断续续。&lt;/p>
+&lt;p>这时打开 &lt;a href="https://ip-go.com/">IP 纯净度检测&lt;/a>看一眼当前出口：位置是不是离你很远、运营商对不对。如果你开了代理或加速工具，出口在外地甚至国外，延迟自然高，关掉再测一次对比就能确认。没开代理但出口位置离谱，可能是运营商走了异地出口，或者 DNS 解析把你导到了远方节点——这种情况换公共 DNS 往往有改善，具体看&lt;a href="https://kjgx.168668520.xyz/dns-guide/">DNS 基础与公共 DNS 怎么选&lt;/a>。&lt;/p>
+&lt;h2 id="第四步只有一个网站慢">第四步：只有一个网站慢&lt;/h2>
+&lt;p>其他网站都快、唯独一个慢，问题通常不在你这边：对方服务器负载高、线路拥堵，或者你的 DNS 把它解析到了不合适的节点。换个时间再试，或者换公共 DNS 后重试。不要因为一个网站慢就全盘改设置。&lt;/p>
+&lt;p>反过来，所有网站都慢但测速正常，检查浏览器插件和后台软件：某些插件会拖慢页面加载，云盘同步、系统更新也会在后台占带宽。任务管理器里看一眼网络占用，元凶经常一目了然。&lt;/p>
+&lt;h2 id="排查顺序总结">排查顺序总结&lt;/h2>
+&lt;ol>
+&lt;li>测速网测三个数字：下载、上传、延迟。&lt;/li>
+&lt;li>有线直连对比，分清宽带问题还是 Wi-Fi 问题。&lt;/li>
+&lt;li>延迟高、丢包，查 IP 出口位置，关代理对比，必要时换公共 DNS。&lt;/li>
+&lt;li>单站慢先等一等或换 DNS 解析，别乱改全局设置。&lt;/li>
+&lt;li>有线测速持续不达标，截图留证找运营商。&lt;/li>
+&lt;/ol>
+&lt;p>按这个顺序走一遍，九成网速问题能定位到具体环节。工具都在本站&lt;a href="https://kjgx.168668520.xyz/#">网络工具&lt;/a>分类里，IP 检测用 &lt;a href="https://ip-go.com/">ip-go.com&lt;/a>，纯小白可以先看&lt;a href="https://kjgx.168668520.xyz/beginner/">纯小白入门指南&lt;/a>。&lt;/p>
+&lt;p>最后提醒：测速数字会随时间段波动，晚高峰小区带宽共享，速度打折很常见，判断宽带是否达标要在不同时间测两三次取平均，不要拿一次晚高峰的结果下结论。排查过程也别同时改多个设置，一次只动一处，改完测一次，这样才知道是哪一步起的作用。&lt;/p></description></item><item><title>IP 检测工具怎么用：纯净度、住宅机房、黑名单看什么</title><link>https://kjgx.168668520.xyz/ip-tools/</link><pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate><guid>https://kjgx.168668520.xyz/ip-tools/</guid><description>&lt;p>拿到一个 IP，先别急着用，测三样：纯净度、住宅还是机房、进没进黑名单。三样都过关，再谈速度。&lt;/p>
 &lt;h2 id="纯净度看什么">纯净度看什么&lt;/h2>
 &lt;p>纯净度就是这个 IP 被网站当正常用户还是可疑流量的程度。风险百分比越低越干净：0–10% 基本正常，30% 以上注册类操作容易被拦，60% 以上别拿来注册账号。&lt;/p>
 &lt;h2 id="住宅还是机房">住宅还是机房&lt;/h2>
