@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>科技共享导航</title><link>https://kjgx.168668520.xyz/</link><description>Recent content on 科技共享导航</description><generator>Hugo</generator><language>zh-CN</language><copyright>kjgx</copyright><lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://kjgx.168668520.xyz/index.xml" rel="self" type="application/rss+xml"/><item><title>DNS基础：公共DNS怎么选，换DNS有什么用</title><link>https://kjgx.168668520.xyz/dns-guide/</link><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate><guid>https://kjgx.168668520.xyz/dns-guide/</guid><description>&lt;p>打开网页时，你输入的是域名，比如 &lt;code>example.com&lt;/code>，但电脑真正连接的是 IP 地址。把域名翻译成 IP 地址的服务就叫 DNS，相当于互联网的电话簿。DNS 慢或者出问题，表现就是网页迟迟打不开、图片加载不出来，但聊天软件却正常——因为聊天软件往往直连 IP，不走这一步翻译。&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>科技共享导航</title><link>https://kjgx.168668520.xyz/</link><description>Recent content on 科技共享导航</description><generator>Hugo</generator><language>zh-CN</language><copyright>kjgx</copyright><lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://kjgx.168668520.xyz/index.xml" rel="self" type="application/rss+xml"/><item><title>手机和电脑之间传文字传文件，5种方法对比</title><link>https://kjgx.168668520.xyz/file-transfer/</link><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate><guid>https://kjgx.168668520.xyz/file-transfer/</guid><description>&lt;p>手机上看到一段文字、一个链接，想弄到电脑上；或者电脑上的文件要发到手机。很多人第一反应是发微信，但文件大了、次数多了就别扭。其实有五种常用方法，各有适合的场景，选对了省很多事。&lt;/p>
+&lt;h2 id="方法一微信文件传输助手">方法一：微信文件传输助手&lt;/h2>
+&lt;p>最顺手，手机电脑都登着微信时，打开「文件传输助手」发过去就行，文字、图片、小文件都行。限制也明显：文件有大小上限，大文件发不了；发过去的内容混在聊天记录里，找起来费劲；公司电脑不让登个人微信的场合用不了。适合临时传一两句文字、一张截图。&lt;/p>
+&lt;h2 id="方法二剪贴板工具传文字最快">方法二：剪贴板工具（传文字最快）&lt;/h2>
+&lt;p>只传文字和链接，不用登录的方法是网络剪贴板：比如本站的&lt;a href="https://clipboard.168668520.xyz">科技共享剪贴板&lt;/a>，在一台设备起个标识符存下文字，到另一台设备输同一个标识符就能取回，还能设过期时间，到期自动删除。不用注册、不用装软件，浏览器打开就能用。注意标识符相当于口令，知道它的人能读到内容，起个不容易被猜到的，别存密码、证件号这类敏感信息，用完可以手动删除。&lt;/p>
+&lt;h2 id="方法三tmpfiles等临时网盘传大文件">方法三：tmpfiles等临时网盘（传大文件）&lt;/h2>
+&lt;p>文件几百兆甚至几个 G，用 tmpfiles 这类临时传输工具：电脑上把文件拖进去，生成一个链接或取件码，手机打开链接下载，不用注册。免费版有大小和有效期限制，过期链接失效。隐私上要记住：链接谁拿到谁能下载，敏感文件别用，或者设好提取密码、下载完就删。常用的有：&lt;a href="https://tmpfiles.org/">tmpfiles&lt;/a>、&lt;a href="https://cowtransfer.com">奶牛快传&lt;/a>、&lt;a href="https://wetransfer.com">WeTransfer&lt;/a>，选一个顺手的就行，不用都注册。&lt;/p>
+&lt;h2 id="方法四数据线最稳最快">方法四：数据线（最稳最快）&lt;/h2>
+&lt;p>文件特别大、网络又差时，数据线直连最靠谱：速度快、不耗流量、不经任何服务器，隐私最好。缺点是麻烦，要找线、要解锁手机信任电脑，苹果和安卓操作还不一样。适合一次性搬几十 G 的照片视频，或者给手机刷机备份这种大事。&lt;/p>
+&lt;h2 id="方法五局域网共享家里长期用">方法五：局域网共享（家里长期用）&lt;/h2>
+&lt;p>手机电脑连同一个 Wi-Fi 时，可以用局域网共享：电脑开共享文件夹，手机用文件管理器访问；或者用各类「隔空投送」式工具互传。设置一次以后长期方便，速度取决于家里 Wi-Fi 质量。注意共享别开给陌生人，公共 Wi-Fi 下不要开，家里路由器密码也要设好。&lt;/p>
+&lt;h2 id="怎么选一句话总结">怎么选，一句话总结&lt;/h2>
+&lt;p>传一句话、一个链接，用剪贴板工具或文件传输助手；传几百兆文件，用 tmpfiles；搬几十 G，用数据线；家里天天互传，花十分钟把局域网共享设好。所有经过网络的方法都记住一条：敏感内容不传，或者传完立刻删。&lt;/p>
+&lt;h2 id="延伸阅读">延伸阅读&lt;/h2>
+&lt;p>传过去的链接怎么整理收藏，看&lt;a href="https://kjgx.168668520.xyz/bookmarks-guide/">浏览器收藏夹整理&lt;/a>；想搭自己的导航页收常用网站，看&lt;a href="https://kjgx.168668520.xyz/deploy-guide/">自己搭一个导航站&lt;/a>；更多工具在本站&lt;a href="https://kjgx.168668520.xyz/#">网络工具&lt;/a>分类里。&lt;/p></description></item><item><title>浏览器收藏夹越攒越乱？这样整理最省事</title><link>https://kjgx.168668520.xyz/bookmarks-guide/</link><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate><guid>https://kjgx.168668520.xyz/bookmarks-guide/</guid><description>&lt;p>收藏夹用久了都一个样：几百条挤在一起，名字五花八门，想找的时候翻半天，最后还是靠搜索。其实整理收藏夹不用大动干戈，半小时理一次，之后顺手维护就行。&lt;/p>
+&lt;h2 id="第一步按用途分文件夹别按网站分">第一步：按用途分文件夹，别按网站分&lt;/h2>
+&lt;p>新建几个大文件夹，比如「工作」「学习」「工具」「娱乐」「待看」。分类标准是「我什么时候会打开它」，不是它属于哪个网站。一条收藏只进一个文件夹，拿不准的进「待看」，定期清。文件夹别超过十个，多了等于没分。名字起短一点，收藏栏上显示得下。&lt;/p>
+&lt;h2 id="第二步删死链和重复">第二步：删死链和重复&lt;/h2>
+&lt;p>很多收藏点开已经是 404 或者变了样，还有同一网站存了好几遍。整理时顺手删：打不开的删、重复的留一条、当时随手存现在想不起为什么的也删。删之前不用心疼，真有用的网站搜一下就能找回来。这一遍删完，收藏夹通常能瘦三分之一。&lt;/p>
+&lt;h2 id="第三步改名字让它能被搜到">第三步：改名字，让它能被搜到&lt;/h2>
+&lt;p>收藏的默认标题常常是一长串广告词。改成你自己的说法，比如把「XX官网-专业领先的在线工具平台」改成「XX工具」。以后在地址栏打关键词，浏览器会自动匹配收藏，名字越贴近你的叫法越好找。常用的几条直接拖到收藏栏上，一眼可见。&lt;/p>
+&lt;h2 id="第四步导出备份换电脑不丢">第四步：导出备份，换电脑不丢&lt;/h2>
+&lt;p>收藏夹是多年积累，丢了可惜。浏览器设置里都有导出书签功能，导成一个 HTML 文件存好，换电脑、重装系统时导入回来。建议每半年导出一次，存到网盘或 U 盘。也可以登录浏览器账号开同步，手机电脑自动一致，但同步账号要保管好，公共电脑上别登录。&lt;/p>
+&lt;h2 id="第五步常用网站放导航站收藏夹只留长尾">第五步：常用网站放导航站，收藏夹只留长尾&lt;/h2>
+&lt;p>天天打开的十几个网站，与其在收藏夹里翻，不如放一个导航页当浏览器起始页：分类排好、图标整齐，打开浏览器就能点。本站就是这么用的，分类在首页一目了然。想自己搭一个专属导航页也不难，看&lt;a href="https://kjgx.168668520.xyz/deploy-guide/">自己搭一个导航站&lt;/a>，不写代码、免费上线。收藏夹则留给不常用但舍不得删的长尾内容，两边分工，找东西快很多。&lt;/p>
+&lt;h2 id="日常维护小习惯">日常维护小习惯&lt;/h2>
+&lt;p>新收藏时顺手选对文件夹，多花两秒，省得以后大整理；「待看」文件夹每月清一次，看完的删、没看的也删，大概率不会再看；每半年导出备份一次。做到这三条，收藏夹基本不会再乱。&lt;/p>
+&lt;h2 id="延伸阅读">延伸阅读&lt;/h2>
+&lt;p>手机电脑之间传链接传文件的方法，看&lt;a href="https://kjgx.168668520.xyz/file-transfer/">传文字传文件5种方法&lt;/a>；免费工具怎么挑不踩坑，看&lt;a href="https://kjgx.168668520.xyz/free-tools/">免费工具怎么选&lt;/a>；更多工具在本站&lt;a href="https://kjgx.168668520.xyz/#">网络工具&lt;/a>分类里。&lt;/p></description></item><item><title>自己搭一个导航站：不写代码，GitHub免费上线</title><link>https://kjgx.168668520.xyz/deploy-guide/</link><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate><guid>https://kjgx.168668520.xyz/deploy-guide/</guid><description>&lt;p>浏览器收藏夹攒多了又乱又难找，很多人想要一个自己的导航页：常用网站分好类，一打开就能点。其实不用买服务器、不用写代码，用 GitHub 的免费服务就能搭出来，本站就是这么上线的。整个过程大约十分钟，之后改链接只改一个文件，保存后自动更新。&lt;/p>
+&lt;p>想先看一遍完整操作，可以看我们的&lt;a href="https://youtu.be/EVWPLDzLVDQ">部署教程视频&lt;/a>（代码陆续有升级，以最新教程为准），跟着点就行；文字步骤在下面，方便对照。&lt;/p>
+&lt;h2 id="第一步fork-仓库">第一步：Fork 仓库&lt;/h2>
+&lt;p>打开本站仓库 &lt;a href="https://github.com/KJGX66F/kjgx-nav">github.com/KJGX66F/kjgx-nav&lt;/a>，点右上角 Fork，把它复制到你自己的 GitHub 账号下。仓库名可以改成你自己的，&lt;strong>自己随便起一个，别照抄示例名&lt;/strong>，起个你记得住的就行。没有 GitHub 账号的先注册一个，免费。&lt;/p>
+&lt;h2 id="第二步启用-actions-自动构建">第二步：启用 Actions 自动构建&lt;/h2>
+&lt;p>Fork 过来的仓库，自动构建默认是关着的，这是新手最容易卡住的一步。进你仓库的 Actions 页面，点「I understand my workflows, go ahead and enable them」启用。启用后，每次你改完文件提交，GitHub 会自动把网站重新生成并发布，不用你手动操作。&lt;/p>
+&lt;h2 id="第三步设置-pages-发布分支">第三步：设置 Pages 发布分支&lt;/h2>
+&lt;p>进仓库 Settings → Pages，把发布来源选为 Deploy from a branch，分支选 &lt;code>gh-pages&lt;/code>，目录选 &lt;code>/(root)&lt;/code>。这一步是告诉 GitHub：把自动构建生成的网页发到网上。设置完等一两分钟，你的导航站地址就是 &lt;code>https://你的用户名.github.io/仓库名&lt;/code>，打开能看到页面说明成功了。&lt;/p>
+&lt;h2 id="第四步改成你自己的链接">第四步：改成你自己的链接&lt;/h2>
+&lt;p>所有链接都在 &lt;code>data/webstack.yml&lt;/code> 这一个文件里，&lt;strong>改链接只改它&lt;/strong>，其他文件不用动。在 GitHub 网页上点开这个文件，点铅笔图标编辑：每个分类下面是一条条网站，改 title 是显示名字，url 是网址，description 是一句介绍。不会写也没关系，照着现有条目的格式复制一行改内容就行，注意缩进对齐。改完点 Commit 提交，等自动构建跑完，刷新你的导航站就是新链接了。图标不用自己找，没填 logo 的条目会自动抓取目标网站的图标。&lt;/p>
+&lt;h2 id="三个容易踩的坑">三个容易踩的坑&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>static/CNAME 不要清空&lt;/strong>。这个文件里写的是绑定的自定义域名，清空后部署会把域名绑定冲掉，网站直接 404。本站就吃过这个亏，后来把域名写回文件才根治。没绑自己域名的也别乱删文件。&lt;/li>
+&lt;li>&lt;strong>不要添加 GitHub 推荐的 static.yml 工作流模板&lt;/strong>。页面上可能会弹出建议让你加一个部署工作流，点了会把没构建的源码直接发布，网站变 404。仓库自带的构建流程已经够用，什么都不用加。&lt;/li>
+&lt;li>&lt;strong>改完没生效先等一分钟&lt;/strong>。自动构建需要时间，Actions 页面能看到进度，绿勾之后再刷新。还显示旧页面多半是浏览器缓存，强制刷新或无痕窗口打开看。&lt;/li>
+&lt;/ul>
+&lt;h2 id="进阶绑自己的域名">进阶：绑自己的域名&lt;/h2>
+&lt;p>用 github.io 地址完全够用。想绑自己的域名，在 Settings → Pages 里填域名，再去域名服务商处加一条 CNAME 记录指向 &lt;code>你的用户名.github.io&lt;/code>，并把域名写进 &lt;code>static/CNAME&lt;/code> 文件。域名要花钱买、要续费，新手建议先用免费地址跑顺了再考虑。&lt;/p></description></item><item><title>DNS基础：公共DNS怎么选，换DNS有什么用</title><link>https://kjgx.168668520.xyz/dns-guide/</link><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate><guid>https://kjgx.168668520.xyz/dns-guide/</guid><description>&lt;p>打开网页时，你输入的是域名，比如 &lt;code>example.com&lt;/code>，但电脑真正连接的是 IP 地址。把域名翻译成 IP 地址的服务就叫 DNS，相当于互联网的电话簿。DNS 慢或者出问题，表现就是网页迟迟打不开、图片加载不出来，但聊天软件却正常——因为聊天软件往往直连 IP，不走这一步翻译。&lt;/p>
 &lt;h2 id="默认-dns-和公共-dns-的区别">默认 DNS 和公共 DNS 的区别&lt;/h2>
 &lt;p>宽带装好时，路由器会自动使用运营商提供的 DNS，绝大多数情况下够用。公共 DNS 是第三方机构免费提供的解析服务，国内常用的有阿里公共 DNS（223.5.5.5）、腾讯 DNSPod（119.29.29.29）、114DNS（114.114.114.114），本站&lt;a href="https://kjgx.168668520.xyz/#">网络工具&lt;/a>分类里都收录了官方页面。&lt;/p>
 &lt;p>换公共 DNS 主要解决三类问题：&lt;/p>
