@@ -117,6 +117,9 @@
     - title: 测速网
       url: https://www.speedtest.cn/
       description: 宽带网速测试
+    - title: Speedtest测速
+      url: https://www.speedtest.net/zh-Hans
+      description: Ookla全球测速，可选海外节点
     - title: 草料二维码
       url: https://cli.im/
       description: 二维码生成器
